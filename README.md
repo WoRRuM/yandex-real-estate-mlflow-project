@@ -28,10 +28,11 @@
 │   ├── register_baseline.py
 │   └── start_mlflow.sh
 └── model_improvement
-    ├── model_improvement.ipynb
+    ├── fitted_model.pkl
     └── model_improvement_ideal.ipynb
 ```
 
+### **Для хранения артефактов MLflow использовался бакет: s3-student-mle-20250906-32f997b9fa**
 ---
 
 ## Используемые инструменты
@@ -99,7 +100,7 @@ DATA_SOURCE_TABLE=clean_real_estate
 DATA_SOURCE_SCHEMA=...
 ```
 
-Примечание: в проекте использовалась `# BASELINE_MODEL_PATH=/home/mle-user/practicum-airflow-exam-project/models/fitted_model.pkl` из проекта airflow для задания. В БД или локально ее может не быть, я добавил этот файл в папку model_improvement.
+Примечание: для воспроизводимой регистрации baseline-модели в репозиторий включён файл `model_improvement/fitted_model.pkl`. Он используется как baseline-артефакт, если исходный путь из проекта Airflow недоступен в текущем окружении.
 
 ---
 
